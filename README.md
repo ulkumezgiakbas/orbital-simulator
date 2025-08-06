@@ -52,6 +52,8 @@ Install dependencies * pip install numpy matplotlib
 Run the simulation * python orbital_simulator.py
 Preview:
 
+<img width="963" height="644" alt="Screenshot 2025-08-06 at 13 06 41" src="https://github.com/user-attachments/assets/f4503f5c-8ea8-4b2b-8795-5de11c0e8cee" />
+
 License
 This project is licensed under the MIT License – feel free to fork and build on it.
 
